@@ -1,9 +1,16 @@
-FIRST AID LAB - GitHub Pages package
+FIRST AID LAB v2.0.0 — GitHub Pages package
+===========================================
+Upload ALL 10 files below to the TOP LEVEL of your GitHub repository
+(not inside a folder):
 
-Upload index.html, manifest.webmanifest and sw.js to the ROOT of a GitHub repository. Enable GitHub Pages under Settings > Pages > Deploy from a branch > main / root. Wait for the published link.
+  index.html  styles.css  diagrams.js  lessons.js  app.js
+  sw.js  manifest.webmanifest  icon.svg  icon-192.png  icon-512.png
 
-Open First-Aid-Lab-preview.html directly on your laptop for an offline preview; it is supplied separately, not needed for GitHub.
+If you published v1 already, upload these over the old files (same repository).
+Student progress is kept: the storage key is unchanged.
 
-Progress uses browser localStorage. Keep the same site address and storage key on updates to preserve it.
+Updating later: change CONTENT_VERSION in lessons.js AND CACHE in sw.js,
+then upload the changed files.
 
-Content is an introductory educational resource, not an accredited first aid qualification. Review ANZCOR guidance periodically.
+This app is an introduction based on ANZCOR guidelines. It is not an
+accredited first aid qualification and does not replace hands-on CPR training.
